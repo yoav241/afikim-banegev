@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>the-last-file</title>
+</head>
+<body>
+    <div id="desktop">
+    
+    <div class="icon"  onclick="showInstruction()">
+        <span>📁</span>
+        <p>THE-BEGGINING.EXE</p>
+    </div>
+    <div class="icon"  onclick="showPuzzle()">
+        <span>📁</span>
+        <p>UNKNOWN-FILES</p>
+    </div>
+    <div class="icon"  onclick="showTrash()">
+        <span>🗑️</span>
+        <p>DELETED-FOREVER</p>
+    </div>
+    <div class="icon" onclick="showSecret()">
+        <span>📄</span>
+        <p>DO-NOT-OPEN.TXT</p>
+    </div>
+
+    <div class="taskbar">
+        <p>the-last-file</p>
+    </div>
+
+</div>
+
+
+    
+   <div id="instruction" style="display:none">
+     <p id="instruct"><pre>SYSTEM ERROR – 2000
+
+קובץ מערכת | 17.11.2000 | 23:47
+
+היי…
+
+אם מישהו מוצא את ההודעה הזאת, אני מקווה שהוא יודע מה הוא עושה.
+
+קוראים לי דני, אני בן 10. המחשב הזה היה המתנה הכי טובה שקיבלתי, אבל משהו מוזר קורה איתו בזמן האחרון.
+
+אתמול בלילה הוא נדלק לבד. הופיעה תיקייה שלא ראיתי קודם, וכשניסיתי לפתוח אותה המסך החשיך.
+
+מאז המחשב מתנהג בצורה מוזרה. השעון קופץ לאחור, קבצים נעלמים ומופיעים מחדש, ולפעמים אני שומע צליל של הודעת שגיאה למרות שאין שום חלון פתוח.
+
+[SYSTEM WARNING: UNKNOWN USER DETECTED]
+
+[ERROR 0x004739: FILES HAVE BEEN ALTERED]
+
+אני בטוח שהשארתי רמזים איפשהו בקבצים הישנים. אני פשוט לא זוכר איפה.
+
+רגע… התיקייה הזאת לא הייתה כאן קודם.
+
+רגע אחד… יש כאן שם שאני לא מכיר.
+
+מעיין?
+
+למה השם הזה מופיע בקבצים שלי? היום אמור להיות יום ההולדת שלה… אבל איך המחשב יודע?
+
+[CRITICAL ERROR: THE SYSTEM IS NO LONGER UNDER YOUR CONTROL]
+
+רגע… אם את קוראת את זה, מעיין, אז כנראה שגם אותך הוא מצא.
+
+אל תסגרי את המחשב. המתנה שלך עדיין לא נמצאה.
+
+[UNKNOWN PROCESS DETECTED… 3… 2… 1…]
+
+— דניsssss</pre></p>
+     <br>
+     <button onclick="backI()">back</button>
+    </div>
+
+    <div id="puzzle" style="display:none">
+
+     <div id="personal" >
+
+      <br><p class="puz">באיזה תאריך מעיין הוציאה רישיון</p>
+      <br><input id="lisence" class="input" type="date">
+      <br><br><input class="submit" type="submit" onclick="lisence()"><br>
+     </div>
+
+
+     <div id="img" style="display:none">
+     <p class="puz">סדר לפי הסדר הכרונולוגי</p><br>
+    <div class="photo">
+        <img src="C:\Users\yoavz\my web\WhatsApp Image 2026-12-08 at 14.56.18.jpeg">
+        <input type="number" min="1" max="4">
+    </div>
+
+    <div class="photo">
+        <img src="C:\Users\yoavz\my web\WhatsApp Image 2026-12-08 at 15.17.11.jpeg">
+        <input type="number" min="1" max="4">
+    </div>
+
+    <div class="photo">
+        <img src="C:\Users\yoavz\my web\WhatsApp Image 2026-12-08 at 15.18.27.jpeg">
+        <input type="number" min="1" max="4">
+    </div>
+
+    <div class="photo">
+        <img src="C:\Users\yoavz\my web\WhatsApp Image 2026-12-08 at 15.18.47.jpeg">
+        <input type="number" min="1" max="4">
+    </div>
+
+    <button id="check" onclick="checkOrder()">בדיקה</button>
+
+    
+    </div>
+    <div id="trueOrFalse" style="display:none">
+        <p class="puz">נכון או לא נכון!</p>
+        <br>
+        <p>המאכל האהוב על מעיין הוא לחם עם אבוקדו?</p><br>
+        לא נכון<input type="radio" name="q1" value="false">                
+        נכון<input type="radio" name="q1" value="true"><br><br>
+         <p>מעיין ניגנה פעם בחלילית?</p><br>
+        לא נכון<input type="radio" name="q2" value="false">                
+        נכון<input type="radio" name="q2" value="true"><br><br>
+        <p>מעיין אוהבת ספגטי?</p><br>
+        לא נכון<input type="radio" name="q3" value="false">                
+        נכון<input type="radio" name="q3" value="true"><br><br>
+          <p>מעיין קוראת לחברות שלה בשמותיהם הפרטיים?</p><br>
+        לא נכון<input type="radio" name="q4" value="false">                
+        נכון<input type="radio" name="q4" value="true"><br><br>
+        <p>מעיין קוראת לרעות נונה?</p><br>
+        לא נכון<input type="radio" name="q5" value="false">                
+        נכון<input type="radio" name="q5" value="true"><br><br>
+
+        <input class="submit" type="submit" onclick="checktrue()">
+        <p id="result"></p>
+    </div>
+
+    <div id="house" style="display:none">
+    <p><pre>
+🍎 = א
+🌙 = ב
+⭐ = ג
+?  = ד
+🚀 = ה
+🧩 = ו
+🎈 = ז
+📁 = ח
+🕰️ = ט
+🦋 = י
+🔒 = כ
+🍀 = ל
+?  = מ
+🐧 = נ
+🎸 = ס
+🌍 = ע
+🍕 = פ
+🧲 = צ
+🎯 = ק
+?  = ר
+🔥 = ש
+🏠 = ת</p></pre><br><br>
+<p>🚀🚀?🔥🔒 <br>🐧?🧲🍎<br>🌙?🕰️🌙📁</p>
+    </div>
+
+    <button onclick="backP()">back</button>
+    </div>
+    
+    <div id="trash" style="display:none">
+
+  <h2>Recycle Bin</h2>
+  <p>Deleted files</p>
+  <hr>
+
+  <p>📄 homework_final.docx</p>
+  <p>🖼️ IMG_1024.jpg</p>
+  <p>📄 shopping_list.txt</p>
+  <p>🖼️ IMG_2048.png</p>
+  <p>📁 old_backup</p>
+  <p>📄 notes_old.txt</p>
+  <p>🖼️ IMG_3321.jpg</p>
+  <p>📄 document_copy.txt</p>
+  <p>🖼️ vacation_photo.png</p>
+  <p>📄 school_project.docx</p>
+  <p>📄 backup_old.zip</p>
+  <p>🖼️ screenshot.png</p>
+  <p>📄 old_messages.txt</p>
+  <p onclick="document.getElementById('secretFile').style.display='block'">
+    🖼️ Do-NOT-delete.txt
+  </p>
+  <p>🖼️ selfie_old.jpg</p>
+  <p>📄 presentation.pptx</p>
+  <p>📄 deleted_notes.txt</p>
+  <p>🖼️ meme_collection.png</p>
+  <p>📁 temporary_files</p>
+  <p>📄 random_stuff.txt</p>
+  <p>🖼️ IMG_7777.jpg</p>
+   
+  
+  <button id="trashbutton" onclick="backT()">back</button>
+ 
+  <div id="secretFile" style="display:none">
+    <hr>
+    <h3>DO-NOT-DELETE.txt</h3>
+    <p><pre>
+
+אם הגעת עד לכאן, כנראה שחיטטת קצת יותר מדי בקבצים הישנים שלי.
+
+האמת היא שלא תכננתי שמישהו ימצא את ההודעה הזאת. היא נשמרה כאן לפני הרבה זמן, בתקופה שבה עוד חשבתי שאפשר פשוט למחוק דברים ולגרום להם להיעלם.
+
+מוזר, לא? לפעמים דווקא הדברים שאנחנו מנסים להיפטר מהם הם אלה ששומרים את המידע החשוב ביותר.
+
+אני לא בטוח למה השארתי את הקובץ הזה, אבל כנראה שהייתה לי סיבה.
+
+7 דברים נשארו כאן מאז הפעם האחרונה שנכנסתי לתיקייה הזאת.
+
+3 מהם בכלל לא שייכים לכאן.
+
+9 פעמים ניסיתי למחוק את ההודעה הזאת, ובכל פעם היא חזרה.
+
+2 דברים בטוח: מישהו ימצא את זה, והוא יצטרך לשים לב לפרטים.
+
+אם קראת עד כאן, כנראה שאתה יודע מה לעשות.
+
+בהצלחה.
+
+</pre></p>
+  </div>
+  </div>
+
+
+    <div id="secret" style="display:none">
+     <p id="secretP">הכניסו קוד סודי כדי להיכנס:</p>
+     <br>
+     <input id="inp" type="password">
+     <br>
+     <br>
+     <p id="message"></p>
+     <br>
+     <input id="submit" type="submit" onclick="SecretSubmit()">
+     <br>
+     <br>
+     <button id="secretBtn" onclick="backS()">back</button>
+    </div>
+
+    <div id="winner" style="display:none">
+     <p class="win"> <pre>ACCESS GRANTED
+
+[ SYSTEM MESSAGE ]
+
+לא האמנתי שמישהו יצליח להגיע עד לכאן.
+
+עברתם את כל הקבצים, פענחתם את כל הרמזים, ואפילו הצלחתם לגלות את מה שניסיתי להסתיר.
+
+אם אתם קוראים את ההודעה הזאת, סימן שהצלחתם.
+
+אבל יש דבר אחד שעוד לא הבנתם…
+
+כל המשחק הזה לא נוצר במקרה.
+
+מעיין, יום הולדת שמח!
+
+הקובץ האחרון נפתח. אפשר לסגור את המחשב.
+
+רגע… כמעט שכחתי.
+
+הפרס שלכם מחכה אצל ה…
+
+[ORGANIZER DETECTED]
+
+[CONNECTION LOST]
+
+הה…
+
+ההור…
+
+ההוהורי//-ם…
+
+הה… ורים-שלךךךך…
+
+[ERROR: TEXT CORRUPTED]
+
+[CRITICAL SYSTEM FAILURE]
+
+[SHUTTING DOWN…]
+
+[3… 2… 1…]</pre></p>
+    </div>
+
+
+
+    <script src="javascript.js"></script>
+</body>
+</html>
+  
