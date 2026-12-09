@@ -271,10 +271,13 @@ h1{
     margin-bottom:10px;
 
 }
-.instruct{
-    text-align: center;
+.instruct {
+    display: block;
+    width: 100%;
     max-width: 700px;
     margin: 0 auto;
+    text-align: center;
+    white-space: normal;
 }
 #mayyan{
     text-align:center;
