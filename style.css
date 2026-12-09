@@ -285,5 +285,6 @@ h1{
 #bk{
     align-item:center;
     text-align:center;
-    margin:0 auto;
-
+    margin:10px 0 auto;
+   display:block
+}
