@@ -41,8 +41,11 @@ if (code === "87392"){
     
     document.getElementById("winner").style.display = "block"
 }
+else if(code ===""){
+     document.getElementById("message").innerHTML = "[error:_no_code_]"
+}
 else{
-    document.getElementById("message").innerHTML = "code is inncorrect"
+    document.getElementById("message").innerHTML = "[error:_wrong_code_]"
 } 
 }
 function lisence(){
