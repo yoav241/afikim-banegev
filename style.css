@@ -231,7 +231,7 @@ button:hover{
 }
 #img{
     display:flex;
-    flex-wrap:warp;
+    flex-wrap:wrap;
     gap:10px;
 }
 
