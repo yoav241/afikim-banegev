@@ -274,7 +274,11 @@ h1{
 pre{
     font-size:15px;
 }
-.instruct{
+#instruct{
+    text-align:center;
+    margin:0 auto;
+}
+#instruct2{
     text-align:center;
     margin:0 auto;
 }
