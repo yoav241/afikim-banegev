@@ -282,12 +282,10 @@ h1{
 #instruction{
     text-align:center;
 }
-#bk{
-    align-item:center;
-    text-align:center;
+#bk {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
     margin-left: auto;
     margin-right: auto;
-    margin-top: 12px;
-}
-   display:block
 }
